@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- GraphiumOS SMS Scopes, shown in PermissionController -->
+    <string name="smsscopes_own_messages">Messages written by this app</string>
+    <string name="smsscopes_own_messages_summary">Messages that this app saved to the message store itself</string>
+    <string name="smsscopes_unknown_address">Unknown sender</string>
+</resources>

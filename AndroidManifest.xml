@@ -116,6 +116,20 @@
                   android:singleUser="true"
                   android:readPermission="android.permission.READ_SMS" />
 
+        <!-- GraphiumOS SMS Scopes: apps with SMS Scopes enabled are redirected to these -->
+        <provider android:name="ScopedSmsProvider"
+                  android:authorities="sms.scoped"
+                  android:multiprocess="false"
+                  android:exported="true" />
+        <provider android:name="ScopedMmsProvider"
+                  android:authorities="mms.scoped"
+                  android:multiprocess="false"
+                  android:exported="true" />
+        <provider android:name="ScopedMmsSmsProvider"
+                  android:authorities="mms-sms.scoped"
+                  android:multiprocess="false"
+                  android:exported="true" />
+
         <provider android:name="CarrierProvider"
                   android:authorities="carrier_information"
                   android:exported="true"
